@@ -8,15 +8,15 @@
 <main>
     <div class="fundo">
          <h1>Welcome BACK!</h1>
-        <form>
+        <form onsubmit="login(event)">
            
             <div class="envelope">
-                <label for="input">Username</label>
-                <input>
+                <label for="login_name">Username</label>
+                <input id="login_name">
             </div>
             <div class="envelope">
-                <label for="input">Password</label>
-                <Input>
+                <label for="login_password">Password</label>
+                <Input id="password">
             </div>
             <div class="envelope">
                 <button type="submit">Sign IN</button>
@@ -26,16 +26,16 @@
 
     <div class="fundo">
         <h2> Welcome IN!</h2>
-        <form>
+        <form onsubmit="signup(event)">
             
 
             <div class="envelope">
-                <label for="input">Username</label>
-                <input>
+                <label for="name">Username</label>
+                <input id="name">
             </div>
             <div class="envelope">
-                <label for="input">Password</label>
-                <Input>
+                <label for="password">Password</label>
+                <Input id="password">
             </div>
             <div class="envelope">
                 <button type="submit">Sign UP</button>
@@ -45,5 +45,8 @@
         </form>
     </div>
 </main>
+
+
+<script src="homepage.js"></script>
     </body>
 </html>
