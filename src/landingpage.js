@@ -64,3 +64,39 @@ function SaveEdit(editData) {
         console.error("Erro:", error);
     });
 }
+
+function deleteUser(event){
+    console.log("BOTÃO ACIONOU A FUNÇÃO de del");
+  delname = document.getElementById("name_in").value;
+delpass = document.getElementById("pass_in").value;
+  let usuarioid = sessionStorage.getItem("userId");
+
+delData = {
+    id: usuarioid,
+    p_name_del : delname,
+    p_pass_del: delpass
+}
+SaveDel(delData)
+}
+
+function SaveDel(delData){
+    fetch("http://localhost:1880/api/delete",{
+        method:"POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify(delData)
+    }
+    ).then(res => res.json())
+    .then(response => {
+        if (response.sucess === true) {
+            alert("Sucess in Deleting");
+        } else {
+            alert("Error in Deleting");
+        }
+    })
+    .catch(error => {
+        console.error("Erro:", error);
+
+    })
+}
