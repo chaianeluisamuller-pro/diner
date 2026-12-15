@@ -1,14 +1,35 @@
 *{
     margin:none;
+ box-sizing:border-box;
     font-family: 'Times New Roman', Times, serif;
 }
 body{
-    display:flex;
+   
     color:white;
     background-color:rgb(12, 21, 51);
      justify-content: center;
   align-content: center;
   gap:30px;
+  padding:20px;    
+}
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    margin:0;
+    display:flex;
+    width:100%;
+    align-items: center;
+
+    justify-content: space-between;
+    box-sizing: border-box;
+    background-color: black;
+    color:white;
+ margin:none;
+  transform: none !important;
+
+  rotate: none important;
+    text-align:center;
     
 }
 main {
@@ -19,12 +40,18 @@ main {
     margin-top: 60px;
 }
 .fundo{
+    position: fixed;
+    z-index: 1000;
+    display:none;
     background-color:rgb(19, 12, 34);
     width: 12em;
     height: 20em;
      border-radius: 10px;
      border: solid white 2px;
      padding: 1em;
+}
+.fundo.fundo-open{
+    display:block;
 }
 h1,h2{
     font-size: 30px;
@@ -39,3 +66,4 @@ h1,h2{
 button{
     margin-top: 20px;
 }
+

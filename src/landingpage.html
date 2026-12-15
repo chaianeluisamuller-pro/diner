@@ -5,9 +5,39 @@
          <link rel="stylesheet" href="./landingpage.css"></rel>
     </head>
     <body>
+
+
+        <header>
+        <h1> Foodie Restaurant</h1>
+        <p>Usuário: ${p_name} Saldo: R$ <span id="saldo">Carregando...</span></p>
+
+         <button id="btn-open">Open</button>
+      <button>☰
+        <select>
+            <option >Editar</option>
+           
+            <option>Voltar</option>
+        </select>
+      </button>
+        
+    </header>
 <main>
-    <div class="fundo">
+    
+    
+    <div id="produtos">
+
+    </div>
+ <div id="Carinho">
+        <h2>Carinho</h2>
+        <ul>Lista do Carinho</ul>
+        <h3>Total: R$: <span id="total">0.00</span></h3>
+       
+        <button id="btn-final" >Finalizar compras</button>
+    </div>
+   
+    <div id="fundo" class="fundo">
          <h1>Welcome to CONFIG!</h1>
+         <button id="btn-close">X</button>
         <form>
            
             <div class="envelope">

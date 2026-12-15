@@ -91,6 +91,9 @@ function SaveDel(delData){
     .then(response => {
         if (response.sucess === true) {
             alert("Sucess in Deleting");
+             setTimeout(() => {
+        window.location.href = "homepage.html";
+    }, 3000);
         } else {
             alert("Error in Deleting");
         }
@@ -100,3 +103,31 @@ function SaveDel(delData){
 
     })
 }
+
+//const btnOpen = document.getElementById("btn-open");
+//const btnClose = document.getElementById("btn-close");
+//const menu = document.getElementById("fundo");
+
+
+//function openMenu(){
+ //menu.classList.add("open");
+//}
+//function closeMenu(){
+ // menu.classList.remove("open");
+//}
+
+
+//tnOpen .addEventListener("click",openMenu);
+//btnClose .addEventListener("click",closeMenu); 
+
+const btnOpen = document.getElementById("btn-open");
+const btnClose = document.getElementById("btn-close");
+const menu = document.getElementById("fundo");
+
+btnOpen.addEventListener("click", () => {
+  menu.classList.add("open");
+});
+
+btnClose.addEventListener("click", () => {
+  menu.classList.remove("open");
+});
